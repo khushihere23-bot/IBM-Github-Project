@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Bites — College Canteen</title>
+  <link rel="stylesheet" href="ibm.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <div>
+        <h1>Campus Bites Canteen</h1>
+        <p class="subtitle">Fresh snacks, quick meals &amp; student favorites</p>
+      </div>
+      <span class="cart-badge" id="cart-count">0 items in cart</span>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="menu-section" aria-label="Food Menu">
+      <h2>Today's Menu</h2>
+      <div class="menu-grid" id="menu-grid"></div>
+    </section>
+
+    <aside class="cart-section" aria-label="Order Cart">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button type="button" class="btn btn-clear" id="clear-cart-btn">
+          Clear Cart
+        </button>
+      </div>
+
+      <ul class="cart-items" id="cart-items">
+        <li class="empty-cart">Your cart is empty. Add items from the menu!</li>
+      </ul>
+
+      <div class="cart-footer">
+        <div class="total-row">
+          <span>Total Bill</span>
+          <strong id="total-amount">₹0.00</strong>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="ibm.js"></script>
+</body>
+</html>
